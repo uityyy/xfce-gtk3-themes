@@ -335,7 +335,7 @@ window.solid-csd decoration {
 	-gtk-icon-effect: dim;
 }
 
-check, arrow, scrollbar button {
+check, arrow, scrollbar button, scrollbar button:hover {
 	background-repeat: no-repeat;
 	background-position: center center;
 	-gtk-icon-source: none;
